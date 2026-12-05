@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>European capitals</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" />
+  <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+  <link rel="stylesheet" href="../assets/style.css" />
+
+  <style>
+    html, body { margin: 0; min-height: 100%; }
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr); gap: 24px; max-width: 1280px; margin: 40px auto; padding: 0 24px; }
+    #map { min-height: 70vh; border-radius: 16px; overflow: hidden; }
+    .story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start; }
+    .story-card { display: flex; min-height: 140px; flex-direction: column; justify-content: space-between; padding: 16px; border: 1px solid #3f3f46; border-radius: 12px; background: #18181b; text-decoration: none; transition: border-color 150ms, background-color 150ms; }
+    .story-card:hover { border-color: #a78bfa; background: #27272a; }
+    .story-card time { color: #a1a1aa; font-size: 0.8rem; }
+    @media (max-width: 760px) { .map-layout { grid-template-columns: 1fr; margin: 20px auto; } #map { min-height: 48vh; } }
+
+    .maplibregl-popup-content {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      pointer-events: none;
+    }
+    .popup-title { font-weight: 600; font-size: 14px; color: #111827; }
+    .popup-subtitle { font-size: 12px; color: #6b7280; margin-top: 2px; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-50">
+  <main class="map-layout">
+    <div id="map" aria-label="Map of European capitals"></div>
+    <section aria-label="Latest reports">
+      <h1 class="mb-4 text-xl font-semibold">Latest reports</h1>
+      <div class="story-grid">
+        <a class="story-card" href="../reports.html"><span class="font-medium">Lights over Prague</span><time datetime="2026-10-26T21:14:00Z">26 Oct · 21:14 UTC</time></a>
+        <a class="story-card" href="../reports/silent-object-above-lisbon/"><span class="font-medium">Silent object above Lisbon</span><time datetime="2026-10-25T22:40:00Z">25 Oct · 22:40 UTC</time></a>
+        <a class="story-card" href="../reports/green-flash-near-helsinki/"><span class="font-medium">Green flash near Helsinki</span><time datetime="2026-10-24T19:05:00Z">24 Oct · 19:05 UTC</time></a>
+        <a class="story-card" href="../reports/coastal-sighting-in-nice/"><span class="font-medium">Coastal sighting in Nice</span><time datetime="2026-10-22T20:32:00Z">22 Oct · 20:32 UTC</time></a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const map = new maplibregl.Map({
+      container: 'map',
+      // Free vector style, no API key needed
+      style: 'https://tiles.openfreemap.org/styles/positron',
+      bounds: [[-12, 34], [30, 62]],   // roughly Europe
+      fitBoundsOptions: { padding: 20 },
+      attributionControl: { compact: true },
+    })
+
+    // Flat (Mercator) map; the default, stated explicitly.
+    // Switch to { type: 'globe' } for a 3D globe.
+    map.on('style.load', () => map.setProjection({ type: 'mercator' }))
+
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right')
+
+    map.on('load', () => {
+      // MapLibre fetches the JSON itself. Just pass the URL.
+      map.addSource('capitals', { type: 'geojson', data: 'capitals.json' })
+
+      map.addLayer({
+        id: 'capital-dots',
+        type: 'circle',
+        source: 'capitals',
+        paint: {
+          'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 5, 8, 9],
+          'circle-color': '#e11d48',
+          'circle-stroke-width': 2,
+          'circle-stroke-color': '#ffffff',
+        },
+      })
+
+      map.addLayer({
+        id: 'capital-labels',
+        type: 'symbol',
+        source: 'capitals',
+        layout: {
+          'text-field': ['get', 'name'],
+          'text-font': ['Noto Sans Bold'],   // must exist in the style's glyph set
+          'text-size': 13,
+          'text-offset': [0, 1.1],
+          'text-anchor': 'top',
+        },
+        paint: {
+          'text-color': '#1f2937',
+          'text-halo-color': '#ffffff',
+          'text-halo-width': 1.5,
+        },
+      })
+
+      // Hover popup
+      const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12 })
+
+      map.on('mouseenter', 'capital-dots', (e) => {
+        map.getCanvas().style.cursor = 'pointer'
+        const f = e.features[0]
+        popup
+          .setLngLat(f.geometry.coordinates)
+          .setHTML(`
+            <div class="popup-title">${f.properties.name}</div>
+            <div class="popup-subtitle">Click to read more</div>
+          `)
+          .addTo(map)
+      })
+
+      map.on('mouseleave', 'capital-dots', () => {
+        map.getCanvas().style.cursor = ''
+        popup.remove()
+      })
+
+      // Click a dot, go to its page
+      map.on('click', 'capital-dots', (e) => {
+        const url = e.features[0].properties.url
+        if (url) window.location.href = url
+      })
+    })
+  </script>
+</body>
+</html>

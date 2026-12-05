@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cosmetra | Cosmetra</title>
+    <meta name="description" content="Sightings, reports, and videos for curious skywatchers.">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/assets/style.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+    <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+    
+    
+  </head>
+  <body class="bg-zinc-950 text-zinc-50">
+    <div class="page-wrapper">
+      <nav class="flex flex-row items-center justify-between border-b border-zinc-700 py-4">
+        <a href="/" class="flex items-center gap-3 text-2xl font-semibold uppercase"><img src="/assets/logo.svg" alt="UFO logo" class="w-10">Cosmetra</a>
+        <ul class="flex flex-row items-center gap-4 text-base">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/sightings.html" class="nav-link">Reports</a></li>
+        </ul>
+        <a href="/#reports" class="inline-flex items-center gap-3 rounded-full border border-violet-500/90 px-6 py-2 font-semibold shadow-[0_0_24px_4px_rgba(139,92,246,0.2)] btn-magic">Report a sighting<img src="/assets/ufo.svg" alt="" aria-hidden="true" class="h-6 w-6 brightness-0 invert"></a>
+      </nav>
+      
+<main class="home-layout">
+            <section><h1 class="mb-2 text-violet-300 font-normal text-base">Sightings map</h1><div id="map"></div></section>
+            <section aria-label="Latest reports"><h2 class="mb-2 text-violet-300 font-normal text-base">Latest reports</h2><div class="story-grid">
+                
+                <a class="story-card" href="/reports/sample-aircraft-lights/"><span class="font-medium">Sample aircraft lights report</span><time datetime="2026-12-03T20:00:00.000Z">3 December 2026 · 20:00 UTC</time></a>
+                
+                <a class="story-card" href="/reports.html"><span class="font-medium">Lights over Prague</span><time datetime="2026-10-26T21:14:00.000Z">26 October 2026 · 21:14 UTC</time></a>
+                
+                <a class="story-card" href="/reports/silent-object-above-lisbon/"><span class="font-medium">Silent object above Lisbon</span><time datetime="2026-10-25T22:40:00.000Z">25 October 2026 · 22:40 UTC</time></a>
+                
+                <a class="story-card" href="/reports/green-flash-near-helsinki/"><span class="font-medium">Green flash near Helsinki</span><time datetime="2026-10-24T19:05:00.000Z">24 October 2026 · 19:05 UTC</time></a>
+                
+                <a class="story-card" href="/reports/coastal-sighting-in-nice/"><span class="font-medium">Coastal sighting in Nice</span><time datetime="2026-10-22T20:32:00.000Z">22 October 2026 · 20:32 UTC</time></a>
+                
+            </div><a href="sightings.html" class="mt-4 inline-flex items-center gap-2 rounded-full border border-zinc-700 px-5 py-2 text-base font-medium transition-colors hover:border-violet-500 hover:text-violet-300">All reports<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5 shrink-0" aria-hidden="true" focusable="false"><path d="M19 22H5C3.34315 22 2 20.6569 2 19V3C2 2.44772 2.44772 2 3 2H17C17.5523 2 18 2.44772 18 3V15H22V19C22 20.6569 20.6569 22 19 22ZM18 17V19C18 19.5523 18.4477 20 19 20C19.5523 20.4477 20 20 20 19V17H18ZM16 20V4H4V19C4 19.5523 4.44772 20 5 20H16ZM6 7H14V9H6V7ZM6 11H14V13H6V11ZM6 15H11V17H6V15Z"/></svg></a></section>        </main>
+        <section aria-label="Follow us" class="mt-6 w-full rounded-xl border border-zinc-700 p-5">
+          <h2 class="mb-4 text-sky-300 font-normal text-base">Follow us</h2>
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <a href="https://www.youtube.com/channel/UCus5bPAa2Nl8AzMPT6FoAcA" class="inline-flex min-h-20 items-center justify-center gap-3 rounded-xl border border-sky-500 shadow-[0_0_24px_4px_rgba(14,165,233,0.2)] bg-transparent px-5 py-4 text-2xl font-semibold text-white transition-colors hover:border-sky-300/60 hover:bg-sky-950/40"><svg viewBox="0 0 24 24" fill="currentColor" class="h-8 w-8" aria-hidden="true"><path d="M12.2439 4C12.778 4.00294 14.1143 4.01586 15.5341 4.07273L16.0375 4.09468C17.467 4.16236 18.8953 4.27798 19.6037 4.4755C20.5486 4.74095 21.2913 5.5155 21.5423 6.49732C21.942 8.05641 21.992 11.0994 21.9982 11.8358L21.9991 11.9884L21.9991 11.9991C21.9991 11.9991 21.9991 12.0028 21.9991 12.0099L21.9982 12.1625C21.992 12.8989 21.942 15.9419 21.5423 17.501C21.2878 18.4864 20.5451 19.261 19.6037 19.5228C18.8953 19.7203 17.467 19.8359 16.0375 19.9036L15.5341 19.9255C14.1143 19.9824 12.778 19.9953 12.2439 19.9983L12.0095 19.9991L11.9991 19.9991C11.9991 19.9991 11.9956 19.9991 11.9887 19.9991L11.7545 19.9983C10.6241 19.9921 5.89772 19.941 4.39451 19.5228C3.4496 19.2573 2.70692 18.4828 2.45587 17.501C2.0562 15.9419 2.00624 12.8989 2 12.1625V11.8358C2.00624 11.0994 2.0562 8.05641 2.45587 6.49732C2.7104 5.51186 3.45308 4.73732 4.39451 4.4755C5.89772 4.05723 10.6241 4.00622 11.7545 4H12.2439ZM9.99911 8.49914V15.4991L15.9991 11.9991L9.99911 8.49914Z"/></svg>YouTube</a>
+            <a href="https://discord.com/" class="inline-flex min-h-20 items-center justify-center gap-3 rounded-xl border border-sky-500 shadow-[0_0_24px_4px_rgba(14,165,233,0.2)] bg-transparent px-5 py-4 text-2xl font-semibold text-white transition-colors hover:border-sky-300/60 hover:bg-sky-950/40"><svg viewBox="0 0 24 24" fill="currentColor" class="h-8 w-8" aria-hidden="true"><path d="M19.3034 5.33716C17.9344 4.71103 16.4805 4.2547 14.9629 4C14.7719 4.32899 14.5596 4.77471 14.411 5.12492C12.7969 4.89144 11.1944 4.89144 9.60255 5.12492C9.45397 4.77471 9.2311 4.32899 9.05068 4C7.52251 4.2547 6.06861 4.71103 4.70915 5.33716C1.96053 9.39111 1.21766 13.3495 1.5891 17.2549C3.41443 18.5815 5.17612 19.388 6.90701 19.9187C7.33151 19.3456 7.71356 18.73 8.04255 18.0827C7.41641 17.8492 6.82211 17.5627 6.24904 17.2231C6.39762 17.117 6.5462 17.0003 6.68416 16.8835C10.1438 18.4648 13.8911 18.4648 17.3082 16.8835C17.4568 17.0003 17.5948 17.117 17.7434 17.2231C17.1703 17.5627 16.576 17.8492 15.9499 18.0827C16.2789 18.73 16.6609 19.3456 17.0854 19.9187C18.8152 19.388 20.5875 18.5815 22.4033 17.2549C22.8596 12.7341 21.6806 8.80747 19.3034 5.33716ZM8.5201 14.8459C7.48007 14.8459 6.63107 13.9014 6.63107 12.7447C6.63107 11.5879 7.45884 10.6434 8.5201 10.6434C9.57071 10.6434 10.4303 11.5879 10.4091 12.7447C10.4091 13.9014 9.57071 14.8459 8.5201 14.8459ZM15.4936 14.8459C14.4535 14.8459 13.6034 13.9014 13.6034 12.7447C13.6034 11.5879 14.4323 10.6434 15.4936 10.6434C16.5442 10.6434 17.4038 11.5879 17.3825 12.7447C17.3825 13.9014 16.5548 14.8459 15.4936 14.8459Z"/></svg>Discord</a>
+            <a href="https://www.tiktok.com/@cosmetra0?is_from_webapp=1&amp;sender_device=pc" class="inline-flex min-h-20 items-center justify-center gap-3 rounded-xl border border-sky-500 shadow-[0_0_24px_4px_rgba(14,165,233,0.2)] bg-transparent px-5 py-4 text-2xl font-semibold text-white transition-colors hover:border-sky-300/60 hover:bg-sky-950/40"><svg viewBox="0 0 24 24" fill="currentColor" class="h-8 w-8" aria-hidden="true"><path d="M16 8.24537V15.5C16 19.0899 13.0899 22 9.5 22C5.91015 22 3 19.0899 3 15.5C3 11.9101 5.91015 9 9.5 9C10.0163 9 10.5185 9.06019 11 9.17393V12.3368C10.5454 12.1208 10.0368 12 9.5 12C7.567 12 6 13.567 6 15.5C6 17.433 7.567 19 9.5 19C11.433 19 13 17.433 13 15.5V2H16C16 4.76142 18.2386 7 21 7V10C19.1081 10 17.3696 9.34328 16 8.24537Z"/></svg>TikTok</a>
+          </div>
+        </section>
+        <section aria-label="Latest videos" class="mt-8">
+          <h2 class="mb-4 text-sky-300 font-normal text-base">Latest videos</h2>
+          <div id="youtube-videos" class="video-grid"><p class="text-zinc-400">Loading latest videos…</p></div>
+        </section>
+        <section aria-label="Report archive" class="mt-8 rounded-xl border border-zinc-700 p-5">
+          <h2 class="mb-3 text-sky-300 font-normal text-base">Report archive</h2>
+          <p class="text-zinc-400">Browse recorded sightings, locations, and available details in the <a class="text-violet-300 underline" href="sightings.html">full report archive</a>.</p>
+        </section>
+        <section id="about" class="btn-magic mx-auto mt-8 w-full max-w-3xl rounded-xl border border-violet-500/90 p-5 text-center shadow-[0_0_24px_4px_rgba(139,92,246,0.2)]">
+          <h2 class="mb-4 text-2xl font-semibold text-violet-300 uppercase">About Cosmetra</h2>
+          <p class="text-zinc-300">Cosmetra brings together unusual sightings, community stories, and videos for curious skywatchers. Explore reports from across Europe and share what you discover.</p>
+        </section>
+
+<script>
+const map = new maplibregl.Map({ container: 'map', style: 'https://tiles.openfreemap.org/styles/positron', bounds: [[-12, 34], [30, 62]], fitBoundsOptions: { padding: 20 }, attributionControl: { compact: true } });
+map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+map.on('load', () => {
+  map.addSource('capitals', { type: 'geojson', data: 'map/capitals.json' });
+  map.addLayer({ id: 'capital-dots', type: 'circle', source: 'capitals', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 5, 8, 9], 'circle-color': '#e11d48', 'circle-stroke-width': 2, 'circle-stroke-color': '#ffffff' } });
+  map.addLayer({ id: 'capital-labels', type: 'symbol', source: 'capitals', layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Bold'], 'text-size': 13, 'text-offset': [0, 1.1], 'text-anchor': 'top' }, paint: { 'text-color': '#1f2937', 'text-halo-color': '#ffffff', 'text-halo-width': 1.5 } });
+  map.on('click', 'capital-dots', e => { const url = e.features[0].properties.url; if (url) window.location.href = url; });
+
+  map.addSource('reports', { type: 'geojson', data: 'map/reports.geojson' });
+  map.addLayer({ id: 'report-pulse-a', type: 'circle', source: 'reports', paint: { 'circle-radius': 10, 'circle-color': '#8b5cf6', 'circle-opacity': 0 } });
+  map.addLayer({ id: 'report-pulse-b', type: 'circle', source: 'reports', paint: { 'circle-radius': 10, 'circle-color': '#8b5cf6', 'circle-opacity': 0 } });
+  map.addLayer({ id: 'report-dots', type: 'circle', source: 'reports', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 5, 8, 8], 'circle-color': '#7c3aed', 'circle-stroke-width': 2, 'circle-stroke-color': '#ffffff' } });
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    ['report-pulse-a', 'report-pulse-b'].forEach(id => {
+      map.setPaintProperty(id, 'circle-radius', 11);
+      map.setPaintProperty(id, 'circle-opacity', 0.18);
+    });
+  } else {
+    let lastPulseFrame = 0;
+    const animateRadar = timestamp => {
+      if (timestamp - lastPulseFrame >= 40) {
+        lastPulseFrame = timestamp;
+        ['report-pulse-a', 'report-pulse-b'].forEach((id, index) => {
+          const phase = ((timestamp / 2200) + index * 0.5) % 1;
+          map.setPaintProperty(id, 'circle-radius', 8 + phase * 18);
+          map.setPaintProperty(id, 'circle-opacity', Math.sin(Math.PI * phase) * 0.28);
+        });
+      }
+      requestAnimationFrame(animateRadar);
+    };
+    requestAnimationFrame(animateRadar);
+  }
+  map.on('mouseenter', 'report-dots', e => {
+    const feature = e.features[0];
+    map.getCanvas().style.cursor = 'pointer';
+    new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12 })
+      .setLngLat(feature.geometry.coordinates)
+      .setText(feature.properties.title)
+      .addTo(map);
+  });
+  map.on('mouseleave', 'report-dots', () => { map.getCanvas().style.cursor = ''; document.querySelectorAll('.maplibregl-popup').forEach(popup => popup.remove()); });
+  map.on('click', 'report-dots', e => { const url = e.features[0].properties.url; if (url) window.location.href = url; });
+});
+const youtubeApiKey = 'AIzaSyD8kRrj03Sdx_D1qe1fnHYZC8NJ2vgs49o';
+const uploadsPlaylist = 'UUus5bPAa2Nl8AzMPT6FoAcA';
+fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${uploadsPlaylist}&maxResults=6&key=${youtubeApiKey}`)
+ .then(r => { if (!r.ok) throw new Error('YouTube API request failed'); return r.json(); })
+ .then(data => {
+   const grid = document.getElementById('youtube-videos');
+   if (!data.items?.length) throw new Error('No videos found');
+   grid.replaceChildren(...data.items.map(item => {
+     const video = item.snippet; const id = video.resourceId.videoId;
+     const a = document.createElement('a'); a.className = 'video-card transition-colors hover:border-sky-400'; a.href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`; a.target = '_blank'; a.rel = 'noopener noreferrer';
+     const img = document.createElement('img'); img.src = video.thumbnails.medium?.url || video.thumbnails.default.url; img.alt = '';
+     const title = document.createElement('p'); title.className = 'p-3 font-medium'; title.textContent = video.title;
+     a.append(img, title); return a;
+   }));
+ }).catch(() => { document.getElementById('youtube-videos').innerHTML = '<p class="text-zinc-400">Could not load videos. <a class="text-sky-300" href="https://www.youtube.com/@Elektra404/videos">Browse the channel on YouTube</a>.</p>'; });
+</script>
+
+      <footer class="mt-12 border-t border-zinc-800 py-6 text-center text-sm text-zinc-500"><p>© 2026 Cosmetra. Sightings shared for curious minds.</p></footer>
+    </div>
+  </body>
+</html>
