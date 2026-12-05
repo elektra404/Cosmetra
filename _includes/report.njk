@@ -1,0 +1,25 @@
+---
+layout: layout.njk
+---
+<main class="py-10">
+  <a href="/sightings.html" class="mb-8 inline-flex rounded-full border border-sky-500/90 px-6 py-2 font-semibold hover:bg-sky-950/40">← Back to reports</a>
+  <header class="mx-auto mb-8 w-full max-w-5xl">
+    <p class="mb-2 text-sky-300">{% if category == "UFO" %}Sighting report · {{ status }}{% else %}Report{% endif %}</p>
+    <h1 class="text-3xl font-semibold sm:text-4xl">{{ title }}</h1>
+    <p class="mt-4 leading-relaxed text-zinc-400">{{ description }}</p>
+  </header>
+  {% if image %}<img src="{{ image }}" alt="{{ imageAlt or '' }}" class="mx-auto mb-8 max-h-[460px] w-full max-w-5xl rounded-xl border border-violet-500/50 object-cover">{% endif %}
+  <div class="video-placeholder mx-auto mb-8 w-full max-w-5xl" aria-label="Video availability">{{ evidence or "No supporting media available" }}</div>
+  {% if category == "UFO" %}
+  <section class="mx-auto mb-8 w-full max-w-5xl rounded-xl border border-violet-500/70 p-5 shadow-[0_0_24px_2px_rgba(139,92,246,0.12)]" aria-label="Report information">
+    <dl class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div><dt class="text-sm text-zinc-500">Location</dt><dd class="mt-1 font-medium">{{ location }}</dd></div>
+      <div><dt class="text-sm text-zinc-500">Time</dt><dd class="mt-1"><time datetime="{{ date | isoDate }}">{{ date | readableDate }} · {{ date | utcTime }}</time></dd></div>
+      <div><dt class="text-sm text-zinc-500">Country</dt><dd class="mt-1">{{ country }}</dd></div>
+      <div><dt class="text-sm text-zinc-500">Approx. coordinates</dt><dd class="mt-1">{{ latitude }}, {{ longitude }}</dd></div>
+    </dl>
+    <p class="mt-4 border-t border-zinc-800 pt-3 text-sm text-zinc-500">Coordinates mark the approximate city centre because the report identifies a city, not a precise observation point.</p>
+  </section>
+  {% endif %}
+  <article class="mx-auto my-12 w-full max-w-5xl"><div class="space-y-8 leading-8 text-zinc-300">{{ content | safe }}</div></article>
+</main>

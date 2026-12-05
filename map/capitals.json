@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [4.9041, 52.3676] },
+      "properties": { "name": "Amsterdam", "country": "Netherlands", "url": "pages/amsterdam.html" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3522, 48.8566] },
+      "properties": { "name": "Paris", "country": "France", "url": "pages/paris.html" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [13.405, 52.52] },
+      "properties": { "name": "Berlin", "country": "Germany", "url": "pages/berlin.html" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [12.4964, 41.9028] },
+      "properties": { "name": "Rome", "country": "Italy", "url": "pages/rome.html" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-3.7038, 40.4168] },
+      "properties": { "name": "Madrid", "country": "Spain", "url": "pages/madrid.html" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [21.0122, 52.2297] },
+      "properties": { "name": "Warsaw", "country": "Poland", "url": "pages/warsaw.html" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [23.7275, 37.9838] },
+      "properties": { "name": "Athens", "country": "Greece", "url": "pages/athens.html" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [18.0686, 59.3293] },
+      "properties": { "name": "Stockholm", "country": "Sweden", "url": "pages/stockholm.html" }
+    }
+  ]
+}
