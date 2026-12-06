@@ -11,7 +11,37 @@ module.exports = function (eleventyConfig) {
     })),
   }));
   eleventyConfig.addFilter("readableDate", (date) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(date)));
+  eleventyConfig.addFilter("youtubeEmbedUrl", (value) => {
+    let url;
+    try {
+      url = new URL(value);
+    } catch {
+      throw new Error("youtubeUrl must be a valid YouTube video URL.");
+    }
+
+    const hostname = url.hostname.toLowerCase();
+    const allowedHosts = ["youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"];
+    if (url.protocol !== "https:" || !allowedHosts.includes(hostname) || url.username || url.password) {
+      throw new Error("youtubeUrl must use a supported HTTPS YouTube URL.");
+    }
+
+    let videoId;
+    if (hostname === "youtu.be") {
+      videoId = url.pathname.split("/").filter(Boolean)[0];
+    } else if (url.pathname === "/watch") {
+      videoId = url.searchParams.get("v");
+    } else {
+      videoId = url.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)\/?$/)?.[1];
+    }
+
+    if (!videoId || !/^[\w-]{11}$/.test(videoId)) {
+      throw new Error("youtubeUrl must identify a valid YouTube video.");
+    }
+
+    return `https://www.youtube-nocookie.com/embed/${videoId}`;
+  });
   eleventyConfig.addPassthroughCopy("assets");
+  eleventyConfig.addPassthroughCopy("images");
   eleventyConfig.addCollection("reports", (collectionApi) =>
     collectionApi.getFilteredByGlob("reports/*.md").sort((a, b) => b.date - a.date),
   );
