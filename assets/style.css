@@ -61,3 +61,6 @@
     .story-card:hover { border-color: #c4b5fd; background: rgba(76,29,149,.2); }
     .story-card time { color: #71717a; font-size: .8rem; }
     @media(max-width: 760px) { .home-layout { grid-template-columns: 1fr; } #map { min-height: 48vh; } }
+    p{
+    font-size: 1.1rem;
+  }
