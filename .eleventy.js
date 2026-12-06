@@ -1,3 +1,5 @@
+const path = require("node:path");
+
 module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("htmlDateString", (date) => new Date(date).toISOString().slice(0, 10));
   eleventyConfig.addFilter("isoDate", (date) => new Date(date).toISOString());
@@ -11,6 +13,13 @@ module.exports = function (eleventyConfig) {
     })),
   }));
   eleventyConfig.addFilter("readableDate", (date) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(date)));
+  eleventyConfig.addFilter("relativeAssetUrl", (assetUrl, pageUrl) => {
+    if (typeof assetUrl !== "string" || !assetUrl.startsWith("/") || assetUrl.startsWith("//")) {
+      return assetUrl;
+    }
+
+    return path.posix.relative(pageUrl, assetUrl);
+  });
   eleventyConfig.addFilter("youtubeEmbedUrl", (value) => {
     let url;
     try {
