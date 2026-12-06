@@ -7,7 +7,7 @@ country: Czechia
 latitude: 50.0875
 longitude: 14.4213
 status: Unconfirmed
-image: /images/bg.webp
+image: /images/shrek.webp
 imageAlt: Starry night sky
 layout: report.njk
 permalink: /reports/lights-over-prague/
