@@ -1,7 +1,7 @@
 ---
 title: Rendlesham forest UFO sighting
 category: UFO
-description: Several bright lights were reported moving across the night sky above Rendlesham Forest. The available record includes a location, but no verified video or detailed witness statement.
+description: Several bright lights were reported moving across the night sky above Rendlesham Forest. 
 location: Rendlesham Forest
 country: England
 latitude: 52.088
