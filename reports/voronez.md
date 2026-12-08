@@ -10,7 +10,7 @@ status: Unconfirmed
 image: /images/uf.jpg
 imageAlt: ufo
 layout: report.njk
-permalink: /reports/UFO-Encounter/
+permalink: /reports/UFO-Encounter-in-Voronezh/
 youtubeUrl: https://www.youtube.com/watch?v=O5ARusDGrbM&t=2s
 ---
 # UFO encounter in Voronezh
