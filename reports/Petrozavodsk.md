@@ -7,7 +7,7 @@ country: Russia
 latitude: 61.7849
 longitude: 34.3469
 status: Unconfirmed
-image: /images/russia1.jpg
+image: /images/russia1.AVIF
 imageAlt: UFO picture
 layout: report.njk
 permalink: /reports/Petrozavodsk/
