@@ -18,13 +18,13 @@ In 1971, the Perron family moved into an old farmhouse in Rhode Island.
 
 What felt like the beginning of a new chapter soon turned into a nightmare that the family would experience for the next ten years. They had no idea that 42 years later, this house would become one of the most famous haunted houses in the world because of just one movie.
 
-Roger and Carolyn Perron wanted to move because their neighborhood had become dangerous and unstable. At first, Roger did not think they could move because they could not afford it. With their financial problems, the dream of moving and buying a house was not easy to achieve. Their current house had very little equity, so they were not in a good financial position to move immediately. The house was listed for $75,000. At first, the Perrons couldn't afford it. Carolyn put down a $500 deposit, and the owner gave the family several months to raise the money. After about five months, they had enough for the down payment, and they purchased the property.
+Roger and Carolyn Perron wanted to move because their neighborhood had become dangerous and unstable. At first, Roger did not think they could move because they could not afford it. With their financial problems, the dream of moving and buying a house was not easy to achieve. Their current house had very little equity, so they were not in a good financial position to move immediately. The conjuring house that they wanted to buy was listed for $75,000. At first, the Perrons couldn't afford it. Carolyn put down a $500 deposit, and the owner gave the family several months to raise the money. After about five months, they had enough for the down payment, and they purchased the property.
 
 After their last Christmas in their old house, the Perron family finally arrived at their new home in January 1971. While visiting the house earlier, no one had seen anything strange or paranormal. They didn’t know that the dark past of this home had been hidden by the seller. Everyone was very excited and hopeful about moving. After saving money for such a long time, their children finally had space to grow up, close to nature and far away from busy streets and town life.
 ![skibidi](/images/family.webp)
 Since it was the middle of winter when they started moving, the weather was harsh and extremely cold. Andrea, the oldest daughter, took a box of their belongings from Roger and quickly made her way to the nearest door. After having a little chat with the previous owner, Mr. Kenyon, who was packing his last belongings, she wanted to go to the kitchen through the front foyer. But she didn’t know that this moment would be the beginning of a nightmare that would last ten years.
 
-Andrea saw a man standing in the corner of the room. Even though he was dressed strangely, he still looked like a human. She said good morning to him because she didn't think it could be something paranormal, and then went on her way to the kitchen. As it turned out, her younger sisters had also seen the same man. Later, her siblings asked their mother about the man they had just seen. She confirmed that no one except the previous owner was in the house with them. Which didn’t make sense. Who was that man standing in the corner of the room, and why had nobody else seen him?
+Andrea saw a man standing in the corner of the room. Even though he was dressed strangely, he still looked like a human. She said good morning to him because she didn't think it could be something paranormal, and then went on her way to the kitchen. As it turned out, her younger sisters had also seen the same man. Later, her siblings asked their mother about the man they had just seen. She confirmed that no one except the previous owner was in the house with them. 
 
 When Mr. Kenyon was about to leave, he handed Roger the keys to their new home and gave him one very creepy piece of advice: “For the sake of your family, leave the lights on at night.” Looking back, this advice was very strange, especially when we consider that the Perron family didn't know there was something weird about this house.
 
@@ -103,7 +103,7 @@ When she went to the doctor for help, he ordered X-rays and blood tests. As it t
 With her health declining, seeing horrifying figures and being targeted by them, we can see that something wanted Carolyn out of the house. The whole family developed a routine. Sleeping beside one another, keeping their bedroom doors open and never leaving anyone alone in a room became part of their daily lives. But even with all this, they still weren’t safe.
 
 In October 1973, one of the Perron family's friends contacted Ed and Lorraine Warren, two of the most famous paranormal investigators, about the horrifying haunting that was going on in their house.
-
+![skibidi](/images/ed.jpg)
 After hearing about what was happening there, the Warrens went to visit them, but finding the farmhouse wasn't easy. The property was hidden deep among the trees, far away from the main road, so it was very hard to find. After getting lost, they finally noticed lights coming from an old house behind the trees. It was around five in the afternoon when they arrived.
 
 Carolyn had already been told by a friend that someone was coming to help her. However, one person was missing that evening: her husband, Roger.
@@ -136,7 +136,7 @@ The Warrens were convinced that they needed to spiritually clean the whole house
 
 She noticed random cars driving past their home, and her daughters were being questioned by children at school and curious people. Somehow, their story became public even though she wanted to keep it private for the sake of her family's peace.
 
-After so many years, the demon who had made Carolyn a target was identified as Bathsheba Sherman. Carolyn knew about her because of her previous research into the history of their house.
+After so many years, the demon who had made Carolyn a target was identified by Warrens as Bathsheba Sherman. Carolyn knew about her because of her previous research into the history of their house.
 
 On Friday evening, Ed and Lorraine arrived with three other vehicles to hold a séance that would help remove the spirits from the Perrons' home, but things didn't go as they had expected. The Warrens brought several people with them, including a priest, a medium and a camera crew.
 
@@ -158,14 +158,14 @@ The paranormal activity actually increased during the following months. Carolyn'
 
 Even though the paranormal events were still happening, the family often didn't feel fear anymore. Cindy noticed that when she told the spirits to leave her alone, they would sometimes listen.
 
-After ten years, the family finally left their house. Even though they left the property, the trauma and experiences were still there. They couldn't just leave them behind. They would stay with the family for the rest of their lives.
+After ten years, the family finally left their house.
 
 More than thirty years later, The Conjuring movie was released in 2013. It was inspired by the Perron family's experiences, but not everything was the same as in real life. In the movie, the Warrens successfully saved the Perron family by performing an exorcism, while in real life, it did more damage than good. During filming, several actors and producers admitted that paranormal activity was present on set.
 
 Vera Farmiga, who played Lorraine, said that three mysterious marks appeared on her computer screen while she was preparing for the role.
-
+![skibidi](/images/vera.jpg)
 After finishing the movie, she discovered three red marks on her thigh. She even took a photo to document the strange situation. She also kept waking up between 3 and 4 a.m. while filming the movie.
-
+![skibidi](/images/scary.png)
 Members of the film crew reported strange noises, things moving on their own and fire alarms going off at random moments.
 
 Are the ghosts that haunted the Perron family still with us? And what had to happen for the Conjuring house to become a portal to the other side? Maybe one day we will find an answer.
