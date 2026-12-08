@@ -1,5 +1,5 @@
 ---
-title: The Petrozavodsk Phenomenon: What Happened in 1977?
+title: The Petrozavodsk Phenomenon What Happened in 1977?
 category: UFO
 description: A mysterious UFO that looked like a jellyfish was seen over Petrozavodsk in 1977. The available record includes a location, but no verified video or detailed witness statement.
 location: Petrozavodsk
@@ -10,7 +10,7 @@ status: Unconfirmed
 image: /images/russia1.jpg
 imageAlt: UFO picture
 layout: report.njk
-permalink: /reports/lights-over-prague/
+permalink: /reports/Petrozavodsk/
 youtubeUrl: https://www.youtube.com/watch?v=O5ARusDGrbM
 ---
 # Petrozavodsk UFO sighting
