@@ -97,7 +97,8 @@ There were 16 pages of code, but at first, only five pages were made public. Aft
 
 The Rendlesham case is often called the British Roswell because the two cases have many things in common. One similarity is the witnesses. Just like in Roswell, the witnesses were soldiers, and the UFO was seen near a military base.
 
-The biggest similarity, in my opinion, is the strange symbols on the object. They looked like ancient Egyptian hieroglyphs. As we learned in the previous episode, James Marcel Jr., just like Jim Penniston, also saw strange symbols connected to a UFO. The difference is that James saw the wreckage, while Jim touched the object. Still, this could suggest that both cases involved the same civilisation as the Roswell incident in 1947.
+The biggest similarity, in my opinion, is the strange symbols on the object. They looked like ancient Egyptian hieroglyphs.
+James Marcel Jr., just like Jim Penniston, also saw strange symbols connected to a UFO. The difference is that James saw the wreckage, while Jim touched the object. Still, this could suggest that both cases involved the same civilisation as the Roswell incident in 1947.
 
 But do people believe this story? Many people believe that a spacecraft really landed in Rendlesham Forest, while others try to find a normal explanation. So what do sceptics think the glowing objects really were?
 
