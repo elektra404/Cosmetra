@@ -1,5 +1,5 @@
 ---
-title: Conjuring house haunting
+title: Haunted history of Conjuring house
 category: Paranormal Evidence
 description: Story of the most popular ghost hauting that took place in 1971.
 location: Rhode Island
