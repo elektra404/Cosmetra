@@ -7,7 +7,7 @@ country: Poland
 latitude: 51.13667
 longitude: 22.03917
 status: Confirmed
-image: /images/shrek.webp
+image: /images/statek.webp
 imageAlt: UFO in Poland
 layout: report.njk
 permalink: /reports/Farmer-met-aliens-by-accident/
