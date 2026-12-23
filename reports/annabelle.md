@@ -7,7 +7,7 @@ country: USA
 latitude: 41.31521
 longitude: -73.25935
 status: Confirmed
-image: /images/anabele.webp
+image: /images/lalka.png
 imageAlt: Starry night sky
 layout: report.njk
 permalink: /reports/Annabelle-haunted-doll/
