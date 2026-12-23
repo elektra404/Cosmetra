@@ -56,11 +56,12 @@ module.exports = function (eleventyConfig) {
   );
 
   return {
-    dir: {
-      input: ".",
-      includes: "_includes",
-      output: "_site",
-    },
+  pathPrefix: "/Cosmetra/",
+  dir: {
+    input: ".",
+    includes: "_includes",
+    output: "_site",
+  },
     templateFormats: ["html", "njk", "md"],
     htmlTemplateEngine: "njk",
     markdownTemplateEngine: "njk",
